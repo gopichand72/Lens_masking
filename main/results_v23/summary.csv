@@ -1,0 +1,26 @@
+image,regions,mask_pixels,mode,conf_min_pct,conf_max_pct,peak_min,peak_max,total_time_s
+1 BF_Blue.bmp,6,83380,lens,30.4,86.6,45.7,129.9,1.0
+10_surface defect 2 BF_Blue.bmp,6,66245,lens,38.6,74.1,57.9,111.1,0.706
+11_tear white star 1 BF_Blue.bmp,4,19607,lens,41.0,74.1,61.5,111.1,0.551
+12_shining spot 1 BF_Blue.bmp,10,234642,lens,35.4,84.3,53.1,126.4,0.968
+13_flash particle 1 BF_Blue.bmp,9,178830,lens,44.4,71.7,66.5,107.6,1.024
+14_surface defect 1 BF_Blue.bmp,7,154855,lens,42.7,81.6,64.1,122.4,0.873
+15_tear 1 BF_Blue.bmp,1,25835,lens,52.8,52.8,79.2,79.2,0.51
+16_pigment 1 BF_Blue.bmp,3,34634,lens,34.8,63.6,52.1,95.4,0.451
+17_flash particle 2 BF_Blue.bmp,11,245945,lens,26.9,83.5,40.3,125.2,1.092
+18_shining spot 2 BF_Blue.bmp,14,265163,lens,29.5,79.5,44.2,119.3,1.45
+19_flash particle 3 BF_Blue.bmp,0,0,lens,,,,,0.221
+2 BF_Blue.bmp,4,11687,lens,31.0,60.2,46.5,90.3,0.52
+20_tear 2 BF_Blue.bmp,11,301058,lens,39.2,83.2,58.8,124.8,1.069
+21_pigment 2 BF_Blue.bmp,1,3160,lens,37.5,37.5,56.2,56.2,0.411
+22_inclusion 3 BF_Blue.bmp,6,129224,lens,43.3,86.9,65.0,130.4,0.789
+23_edge defect 2 BF_Blue.bmp,3,75270,lens,63.3,77.1,95.0,115.7,0.577
+24_edge defect 2 BF_Blue.bmp,3,18603,lens,42.3,57.3,63.5,86.0,0.477
+25_edge defect 2 BF_Blue.bmp,3,37561,lens,62.7,68.5,94.0,102.7,0.577
+3 BF_Blue.bmp,3,8901,lens,51.9,55.2,77.9,82.8,0.617
+4 BF_Blue.bmp,4,73347,lens,44.6,69.9,66.9,104.8,0.632
+5_inclusion 2 BF_Blue.bmp,3,43624,lens,29.9,76.3,44.9,114.4,0.546
+6_hole 1 BF_Blue.bmp,3,19095,lens,46.1,57.0,69.2,85.6,0.508
+7_tear white star 2 BF_Blue.bmp,4,59094,lens,35.0,60.8,52.6,91.1,0.56
+8_hole 2 BF_Blue.bmp,15,300548,lens,27.5,80.2,41.3,120.3,1.365
+9_inclusion 1 BF_Blue.bmp,6,115275,lens,34.3,66.8,51.5,100.2,0.818

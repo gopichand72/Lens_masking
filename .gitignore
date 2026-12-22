@@ -1,0 +1,5 @@
+# Python caches and compiled bytecode
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
