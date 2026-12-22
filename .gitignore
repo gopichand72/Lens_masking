@@ -3,3 +3,6 @@ __pycache__/
 *.py[cod]
 *.nbc
 *.nbi
+
+# Generated results
+/main/results_v23/
